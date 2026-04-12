@@ -8,7 +8,7 @@
             "base": 100,
             "tipusIva": 21,
             "tipus": 0,
-            "abonada": false,
+            "abonada": true,
             "total": 121,
             "iva": 21,
             "estat": 0
